@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Maison Dorée</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">La Maison Dorée</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">À propos de nous</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80'); background-size: cover; background-position: center; min-height: 90vh; display: flex; align-items: center; justify-content: center;">
+  <div style="background: rgba(0,0,0,0.6); width: 100%; min-height: 90vh; display: flex; align-items: center; justify-content: center;">
+    <div class="text-center text-white">
+      <h1 class="display-4 fw-bold">Bienvenue à La Maison Dorée</h1>
+      <p class="lead">Une expérience culinaire d'exception au cœur de Dakar</p>
+      <a href="#menu" class="btn btn-warning btn-lg">Découvrir notre menu</a>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Notre Menu</h2>
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=250&fit=crop" class="card-img-top" alt="Entrée"/>
+          <div class="card-body">
+            <h5 class="card-title">Carpaccio de Saint-Jacques</h5>
+            <p class="card-text">Noix de Saint-Jacques marinées au citron vert, huile de truffe et herbes fraîches.</p>
+            <p class="fw-bold">15000 Cfa</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&h=250&fit=crop" class="card-img-top" alt="Plat"/>
+            <h5 class="card-title">Filet de bœuf Rossini</h5>
+            <p class="card-text">Filet de bœuf, foie gras poêlé, sauce Périgueux à la truffe noire.</p>
+            <p class="fw-bold">25000 Cfa</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&h=250&fit=crop" class="card-img-top" alt="Dessert"/>
+          <div class="card-body">
+            <h5 class="card-title">Mille-feuille Doré</h5>
+            <p class="card-text">Pâte feuilletée caramélisée, crème à la vanille et coulis de fruit de la passion.</p>
+            <p class="fw-bold">10000 Cfa</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">À propos de nous</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="apropos.jpg" class="img-fluid" alt="Notre restaurant"/>
+      </div>
+      <div class="col-md-6">
+        <p>Fondée en 1987, La Maison Dorée est un restaurant gastronomique au cœur de Dakar. Nous proposons une cuisine française raffinée préparée avec des produits frais et locaux.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Contact</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label>Nom</label>
+            <input type="text" class="form-control" placeholder="Votre nom"/>
+          </div>
+          <div class="mb-3">
+            <label>Email</label>
+            <input type="email" class="form-control" placeholder="Votre email"/>
+          </div>
+          <div class="mb-3">
+            <label>Message</label>
+            <textarea class="form-control" rows="4" placeholder="Votre message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-warning w-100">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white py-4">
+  <div class="container text-center">
+    <p>© 2025 La Maison Dorée. Tous droits réservés.</p>
+    <div>
+      <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
